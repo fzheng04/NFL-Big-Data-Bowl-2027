@@ -1,1 +1,3 @@
 nfl-big-data-bowl-2027.zip filter=lfs diff=lfs merge=lfs -text
+filtered_data/*tracking*.csv filter=lfs diff=lfs merge=lfs -text
+filtered_data/player_play.csv filter=lfs diff=lfs merge=lfs -text
